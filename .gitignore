@@ -1,0 +1,22 @@
+venv/
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
+
+# .gitignore evita subir:
+
+# Archivos temporales:
+# __pycache__/
+
+# Configuración personal del IDE:
+# .idea/
+
+# Entornos virtuales:
+# venv/
+
+# Archivos compilados:
+# *.pyc
+
+# Basura del sistema operativo:
+# .DS_Store
